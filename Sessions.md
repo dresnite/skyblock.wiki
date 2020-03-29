@@ -23,6 +23,6 @@ If you decide to change something on a session (such as their rank) unless you k
 ```php
 // $player must be an instance of PocketMine's Player class
 $session = SessionLocator::getSession($player);
-$session->setRank(Session::RANK_OFFICER); // Updates the player rank to officer
+$session->setRank(RankIds::OFFICER); // Updates the player rank to officer
 $session->save(); // Saves the changes to the database
 ```
